@@ -95,7 +95,7 @@ h1{font-family:Oswald,Manrope,sans-serif;text-transform:uppercase;font-size:clam
     <div class="from">Подарунок від бадді з математики</div>
     <h1>Зимова добірка для навчання і настрою</h1>
     <p class="lead">Тут пісні, які ми з Ксюшею самі слухаємо, новорічний вайб і відео, з якими легше сісти за навчання. Біля кожної пісні видно, хто її радить, тож беріть собі на замітку 🫶🏻</p>
-    <div class="stats"><span>🎧 32 пісні</span><span>⏳ ~2 години музики</span><span>🎬 11 відео</span><span>🍅 таймер помодоро</span></div>
+    <div class="stats"><span>🎧 32 пісні</span><span>⏳ ~2 години музики</span><span>🎬 20 відео</span><span>🍅 таймер помодоро</span></div>
     <div class="jump"><a href="#playlist">Плейлист</a><a class="alt" href="#videos">Відео й таймер</a></div>
   </div>
 </header>
@@ -223,7 +223,13 @@ const V=[
  ['Мотивація українською',[
   ['Мрію, але нічого не роблю','Chernyak Blog про самосаботаж і як почати змінювати своє життя · 26 хв','https://www.youtube.com/watch?v=lfKV37ED1Ac'],
   ['Не соромтеся клеїти дурня','Ітан Гоук про сміливість бути собою, українською · 10 хв','https://www.youtube.com/watch?v=R-x_i_C_c5k'],
-  ['Як зрозуміти, що ви зробили достатньо','Роман Набожняк, музикант і ветеран, TEDxYouth@Kyiv · 16 хв','https://www.youtube.com/watch?v=EFTS06oLBq8']
+  ['Як зрозуміти, що ви зробили достатньо','Роман Набожняк, музикант і ветеран, TEDxYouth@Kyiv · 16 хв','https://www.youtube.com/watch?v=EFTS06oLBq8'],
+  ["Що робити, коли не знаєш, з чого почати","project.me.podcast",'https://www.youtube.com/watch?v=VfbTW56kW0E'],
+  ["Deep work. Чому ти не можеш зосередитись і як це виправити","project.me.podcast",'https://www.youtube.com/watch?v=0EcsTQ3qO9c'],
+  ["Чому ми накручуємо себе і не починаємо?","AnutaMo Blog",'https://www.youtube.com/watch?v=3ORZ2Kdtk6Q'],
+  ["У мене нічого не виходить... що робити?","AnutaMo Blog",'https://www.youtube.com/watch?v=fiaqL5QK_jk'],
+  ["Як навчити свій мозок кайфувати від зусиль і корисних звичок","Chernyak Blog, 4 наукові поради",'https://www.youtube.com/watch?v=HhlRhX5BRQA'],
+  ["Як соцмережі руйнують нашу увагу","Chernyak Blog про дофамінову яму і залежність від стимуляції",'https://www.youtube.com/watch?v=Jhg-U80LCE0']
  ]],
  ['Як вчитися ефективніше',[
   ['6 способів змусити мозок запам\'ятати будь-що швидко','Chernyak Blog про запам\'ятовування для НМТ та іспитів','https://www.youtube.com/watch?v=xgAosE7cFxI'],
@@ -234,7 +240,10 @@ const V=[
   ['Inside the mind of a master procrastinator','Тім Урбан смішно і чесно про те, чому ми все відкладаємо · 14 хв','https://www.youtube.com/watch?v=arj7oStGLkU'],
   ['Grit: the power of passion and perseverance','Анджела Дакворт про наполегливість · 6 хв','https://www.youtube.com/watch?v=H14bBuluwB8'],
   ['The power of believing that you can improve','Керол Двек про силу слова «поки що» · 10 хв','https://www.youtube.com/watch?v=_X0mgOOSpLU'],
-  ['Stay hungry, stay foolish','Стів Джобс, промова у Стенфорді · 15 хв','https://www.youtube.com/watch?v=UF8uR6Z6KLc']
+  ['Stay hungry, stay foolish','Стів Джобс, промова у Стенфорді · 15 хв','https://www.youtube.com/watch?v=UF8uR6Z6KLc'],
+  ["The Only Time Management Video You'll Ever Need","Ali Abdaal про те, як керувати часом і встигати більше",'https://www.youtube.com/watch?v=nR80VkXyjYE'],
+  ["The ultimate guide to becoming an academic weapon","Helaine Zhao про навчальні звички, мотивацію та мислення",'https://www.youtube.com/watch?v=njFFncLsX2w'],
+  ["Underrated study tips that top 1% students do","Kai Notebook про недооцінені поради для навчання",'https://www.youtube.com/watch?v=JoTM2Xov1-4']
  ]]
 ];
 document.getElementById('vids').innerHTML=V.map(([h,a])=>`<h3>${h}</h3><div class="vgrid">${a.map(([t,s,u,star])=>`<a class="vid${star?' star':''}" href="${u}" target="_blank" rel="noopener"><div class="th">${play}</div><div class="bd"><div class="k">${star?'наше відео':'YouTube'}</div><div class="t">${t}</div><div class="s">${s}</div></div></a>`).join('')}</div>`).join('');
